@@ -1,0 +1,13 @@
+{
+  "name": "saucedemo-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSE482 Lab - Part B - Cypress E2E tests against saucedemo.com",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
